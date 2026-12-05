@@ -23,6 +23,10 @@ Set `OPENAI_API_KEY` in `.env` to enable the assistant. The key stays on the ser
 
 Copy `.env.example` to `.env`, set the secret values, and add a strong `DB_ROOT_PASSWORD`. Run `docker compose up --build` and open [http://localhost:3000](http://localhost:3000). Compose runs the Spring Boot application and its own MySQL container; this option does not use XAMPP. Do not expose the database port publicly.
 
+## Deploy on Render
+
+The repository includes `render.yaml` for a Docker-based Render web service. In Render, create a new Blueprint from this GitHub repository and provide the requested environment values. `DB_URL`, `DB_USER`, and `DB_PASSWORD` must point to a separately hosted MySQL 8-compatible database reachable from Render; Render does not provision MySQL, and a local XAMPP instance is not reachable by the cloud service. Create the `nexora_hub` database first, then provide a strong unique `JWT_SECRET`, `ADMIN_PASSWORD`, and your OpenAI API key. The Blueprint uses Render's free web-service plan, which may sleep when idle.
+
 ## Accounts and access
 
 - Admin provisioning uses `ADMIN_EMAIL` and `ADMIN_PASSWORD` at startup. Existing admin passwords are not overwritten on later restarts.
