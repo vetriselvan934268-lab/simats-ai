@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#071219">
+    <meta name="description" content="NEXORA HUB connects students to campus updates, useful resources, and intelligent tools.">
+    <title>NEXORA HUB | A smarter campus, connected</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div class="site" id="publicSite">
+      <header class="topbar" id="topbar">
+        <a class="brand" href="#home" aria-label="NEXORA HUB home">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span>NEXORA<span class="brand-light">HUB</span><small>POWERED BY NEXORA</small></span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+        <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+          <a href="#home">Home</a><a href="#about">About</a><a href="#ecosystem">Ecosystem</a><a href="#innovation">Innovation</a><a href="#contact">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="text-button" type="button" data-open-login>Sign in</button>
+          <button class="button button-small button-accent" type="button" data-open-login>Student access <span aria-hidden="true">↗</span></button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero" id="home" aria-labelledby="hero-title">
+          <canvas class="particle-field" id="particleField" aria-hidden="true"></canvas>
+          <div class="hero-image" aria-hidden="true"></div>
+          <div class="hero-grid" aria-hidden="true"></div>
+          <div class="hero-content">
+            <div class="eyebrow"><span class="live-dot"></span> WELCOME TO THE FUTURE <span class="eyebrow-rule"></span> 01 / 04</div>
+            <h1 id="hero-title">BUILDING<br>THE NEXT<br><span class="outlined-word">DIGITAL ERA.</span></h1>
+            <p class="hero-copy">A connected campus for curious minds. Find the updates, ideas, and tools that move your next chapter forward.</p>
+            <div class="hero-actions">
+              <a class="button button-accent" href="#ecosystem">Explore NEXORA <span aria-hidden="true">↗</span></a>
+              <a class="button button-quiet" href="#about"><span class="play-mark" aria-hidden="true">+</span> Discover our vision</a>
+            </div>
+            <div class="hero-footnote"><span>AN OPEN DOOR TO WHAT'S NEXT</span><span class="footnote-line"></span><span>12.98 N / 80.22 E</span></div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="orb-core"><span class="orb-sheen"></span><span class="orb-cross"></span></div>
+            <div class="visual-label visual-label-top"><span>FIELD NOTES</span><b>01 / NEXORA</b></div>
+            <div class="visual-label visual-label-bottom"><span>CONNECTED LEARNING</span><b>ALWAYS IN MOTION <i></i></b></div>
+            <span class="visual-coordinate">NXR—001</span>
+          </div>
+          <a class="scroll-cue" href="#about"><span>SCROLL TO EXPLORE</span><i></i></a>
+        </section>
+
+        <section class="intro section-pad" id="about">
+          <div class="section-index"><span>01</span> / THE IDEA</div>
+          <div class="intro-layout">
+            <h2>MORE THAN<br>TECHNOLOGY.<br><em>A NEW WAY<br>TO INNOVATE.</em></h2>
+            <div class="intro-copy"><span class="tiny-label">A PLATFORM WITH PURPOSE</span><p>NEXORA HUB brings campus information and digital thinking into one clear space. Built to make the everyday simpler, and the possible feel closer.</p><a href="#ecosystem" class="arrow-link">Meet the ecosystem <span aria-hidden="true">↗</span></a></div>
+          </div>
+          <div class="principles" id="innovation">
+            <article class="principle"><span class="principle-number">01 /</span><span class="principle-icon icon-spark" aria-hidden="true">✳</span><h3>INNOVATION</h3><p>Turning creative ideas into meaningful digital solutions.</p></article>
+            <article class="principle"><span class="principle-number">02 /</span><span class="principle-icon icon-orbit" aria-hidden="true">◎</span><h3>INTELLIGENCE</h3><p>Connecting technology with thoughtful experiences.</p></article>
+            <article class="principle"><span class="principle-number">03 /</span><span class="principle-icon icon-forward" aria-hidden="true">↗</span><h3>TRANSFORMATION</h3><p>Making room for new possibilities to take shape.</p></article>
+          </div>
+        </section>
+
+        <section class="ecosystem section-pad" id="ecosystem">
+          <div class="ecosystem-head"><div><div class="section-index"><span>02</span> / THE ECOSYSTEM</div><h2>ONE ECOSYSTEM.<br><em>LIMITLESS POSSIBILITIES.</em></h2></div><p>Everything you need to connect, discover, and take your ideas further.</p></div>
+          <div class="ecosystem-grid">
+            <article class="eco-item"><span class="eco-symbol symbol-ai">AI</span><span class="eco-number">01</span><h3>AI SOLUTIONS</h3><p>Intelligence that helps turn questions into momentum.</p><button type="button" class="eco-link" data-open-login>Explore <span>↗</span></button></article>
+            <article class="eco-item"><span class="eco-symbol symbol-platform">N.</span><span class="eco-number">02</span><h3>DIGITAL PLATFORMS</h3><p>Useful information, joined up in one student space.</p><button type="button" class="eco-link" data-open-login>Explore <span>↗</span></button></article>
+            <article class="eco-item"><span class="eco-symbol symbol-app">[ ]</span><span class="eco-number">03</span><h3>SMART APPLICATIONS</h3><p>Simple, considered tools for the way you learn.</p><button type="button" class="eco-link" data-open-login>Explore <span>↗</span></button></article>
+            <article class="eco-item"><span class="eco-symbol symbol-code">&lt;/&gt;</span><span class="eco-number">04</span><h3>SOFTWARE</h3><p>Digital foundations made to adapt and scale.</p><button type="button" class="eco-link" data-open-login>Explore <span>↗</span></button></article>
+            <article class="eco-item"><span class="eco-symbol symbol-auto">↻</span><span class="eco-number">05</span><h3>AUTOMATION</h3><p>More time for the work that needs your imagination.</p><button type="button" class="eco-link" data-open-login>Explore <span>↗</span></button></article>
+            <article class="eco-item"><span class="eco-symbol symbol-future">∞</span><span class="eco-number">06</span><h3>FUTURE TECHNOLOGIES</h3><p>Exploring what comes next, with curiosity and care.</p><button type="button" class="eco-link" data-open-login>Explore <span>↗</span></button></article>
+          </div>
+        </section>
+
+        <section class="access-band">
+          <div class="band-orbit" aria-hidden="true"></div>
+          <div class="section-index"><span>03</span> / YOUR CAMPUS, CONNECTED</div>
+          <div class="access-layout"><h2>YOUR NEXT<br>MOVE STARTS<br><em>HERE.</em></h2><div class="access-side"><p>Campus updates and shared resources, in one place. Sign in with the account your administrator created to get started.</p><button class="button button-light" type="button" data-open-login>Open student access <span aria-hidden="true">↗</span></button></div></div>
+        </section>
+
+        <section class="contact section-pad" id="contact">
+          <div class="section-index"><span>04</span> / GET IN TOUCH</div>
+          <div class="contact-layout"><div><h2>LET'S MAKE<br><em>WHAT'S NEXT.</em></h2><p>Questions about access or the platform? Send a note to the NEXORA team.</p></div>
+            <form class="contact-form" id="contactForm"><label>Your name<input name="name" autocomplete="name" required minlength="2" maxlength="120" placeholder="Name"></label><label>Email address<input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"></label><label>Your message<textarea name="message" required minlength="10" maxlength="4000" rows="3" placeholder="What can we help with?"></textarea></label><button class="button button-accent" type="submit">Send message <span>↗</span></button><p class="form-message" id="contactMessage" role="status"></p></form>
+          </div>
+        </section>
+      </main>
+      <footer class="footer"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>NEXORA<span class="brand-light">HUB</span><small>POWERED BY NEXORA</small></span></a><form class="footer-newsletter" id="newsletterForm"><label for="newsletterEmail">NOTES FOR WHAT'S NEXT</label><div><input id="newsletterEmail" name="email" type="email" required maxlength="254" placeholder="Email address"><button type="submit" aria-label="Subscribe to NEXORA notes">↗</button></div><p class="form-message" id="newsletterMessage" role="status"></p></form><span>© <span id="year"></span> NEXORA</span></footer>
+    </div>
+
+    <main class="portal" id="portalApp" hidden>
+      <header class="portal-topbar"><a class="brand" href="#portal"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>NEXORA<span class="brand-light">HUB</span><small>POWERED BY NEXORA</small></span></a><div class="portal-identity"><span class="portal-avatar" id="userInitials">N</span><span><b id="userName">Member</b><small id="userRole">STUDENT</small></span><button class="text-button" type="button" id="logoutButton">Sign out</button></div></header>
+      <div class="portal-shell"><aside class="portal-rail"><span class="tiny-label">YOUR SPACE</span><p class="rail-current"><i></i> Overview</p><p><span>01</span> Campus updates</p><p><span>02</span> NEXORA assistant</p><div class="rail-note">A quieter place<br>to get things done.</div><a href="#home" id="backToSite">← Back to NEXORA</a></aside>
+        <section class="portal-main" aria-live="polite"><div class="portal-heading"><div><div class="section-index"><span>MEMBER SPACE</span> / NEXORA HUB</div><h1>Good to have<br><em>you here.</em></h1></div><p>One place for the updates and ideas that keep you moving.</p></div>
+          <section class="admin-workspace" id="adminWorkspace" hidden>
+            <div class="workspace-grid"><form class="workspace-panel" id="studentForm"><div class="panel-kicker">01 / ACCOUNT ACCESS</div><h2>Register a student</h2><p>Create a student sign-in. Share the temporary password with them privately; it is never emailed or shown again.</p><label>Student name<input name="fullName" required minlength="2" maxlength="120" placeholder="Full name"></label><label>Student email<input name="email" type="email" required maxlength="254" placeholder="student@example.com"></label><label>Temporary password<input name="temporaryPassword" type="password" required minlength="12" maxlength="200" autocomplete="new-password" placeholder="At least 12 characters"></label><button class="button button-accent" type="submit">Create student access <span>↗</span></button><p class="form-message" id="studentMessage" role="status"></p></form>
+              <form class="workspace-panel" id="announcementForm"><div class="panel-kicker">02 / CAMPUS INFORMATION</div><h2>Share an update</h2><p>Publish a note for every student account. Updates are visible only after sign-in.</p><label>Announcement title<input name="title" required minlength="3" maxlength="160" placeholder="A clear, short headline"></label><label>Details<textarea name="body" required minlength="5" maxlength="5000" rows="5" placeholder="Write your update..."></textarea></label><button class="button button-outline" type="submit">Publish update <span>↗</span></button><p class="form-message" id="announcementMessage" role="status"></p></form>
+            </div>
+            <section class="student-directory"><div class="directory-heading"><div><div class="panel-kicker">03 / REGISTERED ACCOUNTS</div><h2>Student access</h2></div><span id="studentCount">0 ACCOUNTS</span></div><div class="table-wrap"><table><thead><tr><th>STUDENT</th><th>EMAIL</th><th>JOINED</th></tr></thead><tbody id="studentRows"><tr><td colspan="3">Loading accounts...</td></tr></tbody></table></div></section>
+          </section>
+          <section class="student-workspace" id="studentWorkspace" hidden>
+            <div class="student-dashboard-grid"><section class="student-updates"><div class="panel-kicker">01 / CAMPUS UPDATES</div><h2>Latest notes</h2><div class="announcement-list" id="announcementList"><p class="empty-state">Loading the latest updates...</p></div></section>
+              <section class="assistant-panel"><div class="assistant-heading"><span class="assistant-status"><i></i> ONLINE</span><span class="assistant-mark">N.</span></div><div class="panel-kicker">02 / YOUR NEXORA ASSISTANT</div><h2>Curiosity,<br><em>meet answers.</em></h2><p>Ask a study, technology, or portal question. The assistant does not access personal student records.</p><div class="chat-messages" id="chatMessages" aria-live="polite"><p class="assistant-reply">Hi <span id="assistantName">there</span>. What are you curious about?</p></div><form class="chat-form" id="chatForm"><label class="visually-hidden" for="chatInput">Message the NEXORA assistant</label><input id="chatInput" name="message" required maxlength="2000" placeholder="Ask a question..."><button type="submit" aria-label="Send message">↗</button></form><p class="form-message" id="chatMessage" role="status"></p></section></div>
+          </section>
+          <form class="password-panel" id="passwordForm"><div><div class="panel-kicker">ACCOUNT SECURITY</div><h2>Change your password</h2><p>Use a unique password with at least 12 characters.</p></div><label>Current password<input name="currentPassword" type="password" required autocomplete="current-password"></label><label>New password<input name="newPassword" type="password" required minlength="12" autocomplete="new-password"></label><button class="button button-outline" type="submit">Update password</button><p class="form-message" id="passwordMessage" role="status"></p></form>
+        </section>
+      </div>
+    </main>
+
+    <dialog class="login-dialog" id="loginDialog" aria-labelledby="loginTitle"><button class="dialog-close" id="closeDialog" type="button" aria-label="Close sign in">×</button><div class="dialog-symbol"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span></div><div class="panel-kicker">NEXORA HUB / MEMBER ACCESS</div><h2 id="loginTitle">Welcome<br><em>back.</em></h2><p>Sign in with the email and password provided by your administrator.</p><form id="loginForm"><label>Email address<input name="email" type="email" required autocomplete="username" placeholder="you@example.com"></label><label>Password<input name="password" type="password" required autocomplete="current-password" placeholder="Your password"></label><button class="button button-accent" type="submit">Sign in <span>↗</span></button><p class="form-message" id="loginMessage" role="status"></p></form><div class="dialog-foot">NEED ACCESS? CONTACT YOUR PORTAL ADMINISTRATOR.</div></dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
